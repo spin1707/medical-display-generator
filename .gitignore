@@ -1,0 +1,24 @@
+# Generated display board images (PNG/JPG outputs)
+display_v*.png
+display_v*.html
+*.jpg
+*.jpeg
+
+# Keep only source files
+!scripts/
+!SKILL.md
+!README.md
+!.gitignore
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
